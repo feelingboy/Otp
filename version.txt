@@ -1,2 +1,2 @@
-STATUS=ON
-F14E825B9531A4E7
+1.6
+https://raw.githubusercontent.com/feelingboy/Otp/main/mainnew.py
